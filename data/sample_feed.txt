@@ -1,0 +1,3 @@
+198.51.100.45
+another-bad-domain.test
+hash-xyz

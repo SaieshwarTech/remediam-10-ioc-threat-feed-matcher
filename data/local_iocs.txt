@@ -1,0 +1,3 @@
+malicious.example
+198.51.100.45
+bad-hash-123
